@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# 编辑器（本地配置，一般不提交）
+.vscode/
+.idea/
+
+# scrap 项目：浏览器配置与登录凭证（勿提交）
+scrap/.browser_profile/
+scrap/taobao_auth.json
+
+# 系统与临时文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+*.tmp
+~$*
